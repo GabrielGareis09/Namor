@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#120d1c">
+<title>Para você, meu amor 🤍</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--cream:#fff8f0;--rose:#e7a6b5;--gold:#e8c98d;--ink:#211727}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#120d1c;color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 15% 15%,#55304766,transparent 42%),radial-gradient(ellipse at 85% 75%,#243c4b55,transparent 42%),linear-gradient(145deg,#120d1c,#1e1426 55%,#101923)}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.12;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+main{width:min(100% - 36px,920px);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:72px 0 56px}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:.68rem;font-weight:600}
+h1,h2,.quote{font-family:'Playfair Display',serif}
+h1{font-size:clamp(3.1rem,10vw,7rem);line-height:.98;font-weight:500;margin:25px 0 20px;letter-spacing:-.055em}
+h1 em{color:#efb9c5;font-weight:500}
+.subtitle{color:#d9cbd9;font-size:clamp(.95rem,2.4vw,1.12rem);line-height:1.8;max-width:510px;margin:0 auto}
+.hero-flower{width:min(270px,65vw);height:auto;margin:34px auto 22px;filter:drop-shadow(0 12px 35px #e8a6b533);animation:float 5s ease-in-out infinite}
+.scroll-hint{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:#bcaebe;margin-top:35px}
+.scroll-hint span{display:block;font-size:1.4rem;margin-top:9px;animation:bob 1.8s infinite}
+@keyframes float{50%{transform:translateY(-12px) rotate(1deg)}}
+@keyframes bob{50%{transform:translateY(6px)}}
+section{padding:95px 0}
+.section-kicker{text-align:center;color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font-size:.68rem}
+h2{text-align:center;font-size:clamp(2.2rem,6vw,4rem);font-weight:500;line-height:1.12;margin:17px 0 24px}
+.story{max-width:700px;margin:auto;text-align:center;color:#e6dce6;font-size:1.04rem;line-height:2}
+.story p{margin:0 0 22px}
+.story strong{color:#f3c3ce;font-weight:600}
+.lily-divider{display:flex;align-items:center;justify-content:center;gap:17px;margin:45px 0;color:var(--gold)}
+.lily-divider:before,.lily-divider:after{content:"";height:1px;width:min(22vw,120px);background:linear-gradient(90deg,transparent,#b99876)}
+.lily-divider:after{transform:rotate(180deg)}
+.memory-card{max-width:740px;margin:0 auto;padding:clamp(27px,6vw,55px);border:1px solid #ffffff20;border-radius:26px;background:linear-gradient(135deg,#ffffff0d,#ffffff04);box-shadow:0 25px 90px #0004;position:relative;overflow:hidden}
+.memory-card:before{content:"✧";position:absolute;right:24px;top:12px;color:#e8c98d55;font-size:5rem}
+.quote{text-align:center;font-size:clamp(1.55rem,4vw,2.45rem);line-height:1.45;color:#f5dce1}
+.signature{text-align:center;color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.7rem;margin-top:28px}
+.final{padding:80px 0 110px;text-align:center}
+.final h2{margin-bottom:18px}
+.final p{color:#d9cbd9;line-height:1.8;max-width:500px;margin:0 auto 30px}
+button{border:1px solid #f1c7d1;background:linear-gradient(135deg,#f0c3ce,#d994aa);color:#261522;padding:16px 25px;border-radius:999px;font:600 .9rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 10px 35px #e7a6b533;transition:transform .25s,box-shadow .25s}
+button:hover{transform:translateY(-3px);box-shadow:0 15px 45px #e7a6b555}
+.hidden-note{max-height:0;opacity:0;overflow:hidden;transition:max-height 1s ease,opacity .8s ease,margin .8s ease}
+.hidden-note.open{max-height:250px;opacity:1;margin:30px auto 0}
+.hidden-note div{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,4vw,2.2rem);color:#f4c8d2}
+footer{text-align:center;padding:25px;color:#9d8c9e;font-size:.72rem;letter-spacing:.12em}
+.spark{position:fixed;width:3px;height:3px;border-radius:50%;background:#ffe9c6;box-shadow:0 0 12px 2px #ffe9c677;pointer-events:none;animation:twinkle 4s ease-in-out infinite;z-index:-1}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:1;transform:scale(1.5)}}
+@media(max-width:600px){section{padding:72px 0}.story{font-size:.98rem}.hero{padding-top:45px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<main>
+  <header class="hero">
+    <div>
+      <div class="eyebrow">uma página inteira · só para você</div>
+      <h1>Se eu pudesse<br>te oferecer o <em>mundo…</em></h1>
+      <p class="subtitle">eu começaria por estas pequenas palavras — porque até o mais bonito dos jardins parece simples quando comparado a você.</p>
+      <svg class="hero-flower" viewBox="0 0 300 300" role="img" aria-label="Ilustração delicada de um lírio branco">
+        <defs>
+          <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf7"/><stop offset=".55" stop-color="#f6e7e8"/><stop offset="1" stop-color="#dca8b9"/></linearGradient>
+          <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b5c49a"/><stop offset="1" stop-color="#647d69"/></linearGradient>
+        </defs>
+        <path d="M151 154 C153 205 145 244 126 283" fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M146 220 C105 190 84 211 116 239 C132 246 142 236 146 220Z" fill="#81977b"/>
+        <path d="M148 235 C181 199 208 214 177 244 C161 251 151 245 148 235Z" fill="#9caf8d"/>
+        <g transform="translate(150 133)">
+          <path d="M0 8 C-50 -5 -85 -61 -39 -89 C-9 -105 3 -40 0 8Z" fill="url(#petal)" stroke="#e5c4ce" stroke-width="1.4"/>
+          <path d="M0 8 C-5 -48 5 -112 29 -98 C59 -81 35 -17 0 8Z" fill="url(#petal)" stroke="#e5c4ce" stroke-width="1.4"/>
+          <path d="M0 8 C28 -41 78 -70 84 -38 C90 -5 31 16 0 8Z" fill="url(#petal)" stroke="#e5c4ce" stroke-width="1.4"/>
+          <path d="M0 8 C54 3 99 26 76 52 C54 77 12 36 0 8Z" fill="url(#petal)" stroke="#e5c4ce" stroke-width="1.4"/>
+          <path d="M0 8 C8 60 -14 106 -39 81 C-63 57 -20 18 0 8Z" fill="url(#petal)" stroke="#e5c4ce" stroke-width="1.4"/>
+          <path d="M0 8 C-44 42 -91 42 -83 8 C-76 -21 -22 -9 0 8Z" fill="url(#petal)" stroke="#e5c4ce" stroke-width="1.4"/>
+          <path d="M0 8 C-36 -30 -47 -79 -17 -83 C12 -86 16 -21 0 8Z" fill="#fffaf3" opacity=".8"/>
+          <g stroke="#bd9a55" stroke-width="2" stroke-linecap="round"><path d="M0 8 L-25 -28"/><path d="M0 8 L17 -36"/><path d="M0 8 L43 -8"/><path d="M0 8 L42 30"/><path d="M0 8 L-18 49"/><path d="M0 8 L-48 13"/></g>
+          <g fill="#e8c98d"><circle cx="-25" cy="-28" r="3.5"/><circle cx="17" cy="-36" r="3.5"/><circle cx="43" cy="-8" r="3.5"/><circle cx="42" cy="30" r="3.5"/><circle cx="-18" cy="49" r="3.5"/><circle cx="-48" cy="13" r="3.5"/></g>
+        </g>
+      </svg>
+      <div class="scroll-hint">continue, tem mais <span>↓</span></div>
+    </div>
+  </header>
+
+  <section>
+    <div class="section-kicker">sobre você e seus lírios</div>
+    <h2>Algumas flores<br>têm o seu jeito.</h2>
+    <div class="story">
+      <p>Eu entendo por que você gosta tanto de lírios. Eles têm uma beleza que não precisa chamar atenção o tempo todo. São delicados, elegantes e especiais — daquelas coisas que a gente olha por alguns segundos a mais, só para admirar.</p>
+      <p>E, de alguma forma, quando penso neles, penso em você. Não porque uma flor consiga explicar quem você é, mas porque ela me lembra que existem belezas que tornam o dia mais leve simplesmente por estarem nele.</p>
+      <p>Os lírios podem enfeitar um jardim, um quarto ou um vaso. Você, por outro lado, deixa mais bonito um lugar muito maior: <strong>a minha vida.</strong></p>
+    </div>
+    <div class="lily-divider">✧ ❀ ✧</div>
+    <div class="memory-card">
+      <div class="quote">“Se cada lírio pudesse guardar um motivo pelo qual eu gosto de você, ainda assim não haveria flores suficientes.”</div>
+      <div class="signature">com todo o meu carinho</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-kicker">um lembrete para sempre</div>
+    <h2>Você é meu<br><em>detalhe favorito.</em></h2>
+    <div class="story">
+      <p>Quero que você saiba o quanto é importante para mim. Gosto do seu jeito, da sua presença, das pequenas coisas que talvez você nem perceba que faz. Gosto de poder dividir momentos com você e de descobrir, dia após dia, novos motivos para agradecer por ter você na minha vida.</p>
+      <p>Não existe texto perfeito para traduzir tudo isso. Então fica aqui uma promessa simples: nunca quero deixar de demonstrar o quanto você é especial, de cuidar do que estamos construindo e de fazer você se sentir amada.</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="section-kicker">e antes de você ir…</div>
+    <h2>Eu te amo. 🤍</h2>
+    <p>Esta página acaba, mas o carinho que coloquei em cada detalhe dela não cabe em uma tela.</p>
+    <button id="reveal" type="button">uma última coisinha ✨</button>
+    <div class="hidden-note" id="note"><div>Você é mais bonita que qualquer jardim. E eu escolheria você em todos eles.</div></div>
+  </section>
+</main>
+<footer>feito com carinho, especialmente para você · 🤍</footer>
+<script>
+const note=document.getElementById('note');
+const button=document.getElementById('reveal');
+button.addEventListener('click',()=>{
+  const opened=note.classList.toggle('open');
+  button.textContent=opened?'guarde esse carinho 🤍':'uma última coisinha ✨';
+  if(opened) note.scrollIntoView({behavior:'smooth',block:'center'});
+});
+for(let i=0;i<34;i++){
+  const s=document.createElement('i');
+  s.className='spark';
+  s.style.left=(Math.random()*100)+'vw';
+  s.style.top=(Math.random()*100)+'vh';
+  s.style.animationDelay=(Math.random()*4)+'s';
+  s.style.animationDuration=(3+Math.random()*4)+'s';
+  document.body.appendChild(s);
+}
+</script>
+</body>
+</html>
